@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "scale_k": 50,
+  "weights": {
+    "2": 0.15,
+    "3": 0.35,
+    "4": 0.5
+  },
+  "min_coverage": 0.95,
+  "fresh_days": 30,
+  "license": {
+    "attribution": "Rarist TLD Index",
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "source": "https://rarist.net/zones/index",
+  "latest_week": "2026-W48",
+  "first_week": "2026-W48",
+  "weeks": 1
+}
