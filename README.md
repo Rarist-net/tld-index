@@ -28,7 +28,7 @@ A weekly index of public domain zones (TLDs) by how full their short name space 
 
 Source and the live table: [https://rarist.net/zones/index](https://rarist.net/zones/index). Updated automatically after each weekly snapshot.
 
-- Latest week: **2026-W48**, computed 2026-11-27T22:05:14Z, methodology v1.
+- Latest week: **2026-W48**, computed 2026-11-29T09:38:24Z, methodology v1.
 - History: 2026-W48 – 2026-W48.
 - GitHub: [github.com/Rarist-net/tld-index](https://github.com/Rarist-net/tld-index)
 - Hugging Face: [huggingface.co/datasets/raristnet/tld-index](https://huggingface.co/datasets/raristnet/tld-index)
