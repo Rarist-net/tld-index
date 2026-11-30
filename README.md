@@ -28,8 +28,8 @@ A weekly index of public domain zones (TLDs) by how full their short name space 
 
 Source and the live table: [https://rarist.net/zones/index](https://rarist.net/zones/index). Updated automatically after each weekly snapshot.
 
-- Latest week: **2026-W48**, computed 2026-11-29T09:38:24Z, methodology v1.
-- History: 2026-W48 – 2026-W48.
+- Latest week: **2026-W49**, computed 2026-11-30T00:28:34Z, methodology v1.
+- History: 2026-W48 – 2026-W49.
 - GitHub: [github.com/Rarist-net/tld-index](https://github.com/Rarist-net/tld-index)
 - Hugging Face: [huggingface.co/datasets/raristnet/tld-index](https://huggingface.co/datasets/raristnet/tld-index)
 
@@ -77,14 +77,14 @@ Shares are fractions from 0 to 1. An empty cell means there is no value: the zon
 
 ## How to cite
 
-> Source: Rarist TLD Index, week 2026-W48 — https://rarist.net/zones/index
+> Source: Rarist TLD Index, week 2026-W49 — https://rarist.net/zones/index
 
 ```bibtex
 @misc{rarist_tld_index,
   title        = {Rarist TLD Index},
   author       = {Rarist},
   year         = {2026},
-  note         = {Week 2026-W48, methodology v1},
+  note         = {Week 2026-W49, methodology v1},
   howpublished = {\url{https://rarist.net/zones/index}}
 }
 ```
